@@ -2,7 +2,7 @@
 
 > GodiKit 官方文档仓库
 
-[العربية](../ar-SA/README.md) | [বাংলা](../bn-BD/README.md) | [Deutsch](../de-DE/README.md) | [English](../en-US/README.md) | [Español](../es-ES/README.md) | [Français](../fr-FR/README.md) | [हिन्दी](../hi-IN/README.md) | [Bahasa Indonesia](../id-ID/README.md) | [Italiano](../it-IT/README.md) | [日本語](../ja-JP/README.md) | [한국어](../ko-KR/README.md) | [मराठी](../mr-IN/README.md) | [Bahasa Melayu](../ms-MY/README.md) | [Nederlands](../nl-NL/README.md) | [Polski](../pl-PL/README.md) | [Português (Brasil)](../pt-BR/README.md) | [Русский](../ru-RU/README.md) | [ไทย](../th-TH/README.md) | [Türkçe](../tr-TR/README.md) | [اردو](../ur-PK/README.md) | [Tiếng Việt](../vi-VN/README.md) | 简体中文 | [繁體中文](../zh-TW/README.md)
+简体中文 | [繁體中文](../zh-TW/README.md) | [العربية](../ar-SA/README.md) | [বাংলা](../bn-BD/README.md) | [Deutsch](../de-DE/README.md) | [English](../en-US/README.md) | [Español](../es-ES/README.md) | [Français](../fr-FR/README.md) | [हिन्दी](../hi-IN/README.md) | [Bahasa Indonesia](../id-ID/README.md) | [Italiano](../it-IT/README.md) | [日本語](../ja-JP/README.md) | [한국어](../ko-KR/README.md) | [मराठी](../mr-IN/README.md) | [Bahasa Melayu](../ms-MY/README.md) | [Nederlands](../nl-NL/README.md) | [Polski](../pl-PL/README.md) | [Português (Brasil)](../pt-BR/README.md) | [Русский](../ru-RU/README.md) | [ไทย](../th-TH/README.md) | [Türkçe](../tr-TR/README.md) | [اردو](../ur-PK/README.md) | [Tiếng Việt](../vi-VN/README.md)
 
 ## 介绍
 
