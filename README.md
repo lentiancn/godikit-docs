@@ -67,4 +67,3 @@ copyright owner and require prior written permission for any use.
 ## Contact
 
 - Official website: https://www.godikit.com
-- Repository: https://gitee.com/lentiancn/godikit-docs

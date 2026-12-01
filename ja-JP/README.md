@@ -65,4 +65,3 @@
 ## 連絡先
 
 - 公式サイト：https://www.godikit.com
-- リポジトリ：https://gitee.com/lentiancn/godikit-docs

@@ -67,4 +67,3 @@ de los derechos de autor y requieren autorización escrita previa para cualquier
 ## Contacto
 
 - Sitio web oficial: https://www.godikit.com
-- Repositorio: https://gitee.com/lentiancn/godikit-docs

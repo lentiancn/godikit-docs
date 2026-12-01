@@ -68,4 +68,3 @@ kullanım için önceden yazılı izin alınmalıdır.
 ## İletişim
 
 - Resmî web sitesi: https://www.godikit.com
-- Depo adresi: https://gitee.com/lentiancn/godikit-docs

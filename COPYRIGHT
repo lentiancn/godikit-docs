@@ -1,11 +1,6 @@
-# 版权声明 / Copyright
+# Copyright
 
-- [简体中文 (zh-CN)](./zh-CN/COPYRIGHT)
-- [繁體中文 (zh-TW)](./zh-TW/COPYRIGHT)
 - [English (en-US)](./en-US/COPYRIGHT)
-- [العربية (ar-SA)](./ar-SA/COPYRIGHT)
-- [বাংলা (bn-BD)](./bn-BD/COPYRIGHT)
-- [Deutsch (de-DE)](./de-DE/COPYRIGHT)
 - [Español (es-ES)](./es-ES/COPYRIGHT)
 - [Français (fr-FR)](./fr-FR/COPYRIGHT)
 - [हिन्दी (hi-IN)](./hi-IN/COPYRIGHT)
@@ -23,5 +18,10 @@
 - [Türkçe (tr-TR)](./tr-TR/COPYRIGHT)
 - [اردو (ur-PK)](./ur-PK/COPYRIGHT)
 - [Tiếng Việt (vi-VN)](./vi-VN/COPYRIGHT)
+- [简体中文 (zh-CN)](./zh-CN/COPYRIGHT)
+- [繁體中文 (zh-TW)](./zh-TW/COPYRIGHT)
+- [العربية (ar-SA)](./ar-SA/COPYRIGHT)
+- [বাংলা (bn-BD)](./bn-BD/COPYRIGHT)
+- [Deutsch (de-DE)](./de-DE/COPYRIGHT)
 
-许可协议 / License：[LICENSE](./LICENSE)
+License: [LICENSE](./LICENSE)

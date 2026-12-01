@@ -63,4 +63,3 @@
 ## 聯絡方式
 
 - 官方網站：https://www.godikit.com
-- 倉庫位址：https://gitee.com/lentiancn/godikit-docs

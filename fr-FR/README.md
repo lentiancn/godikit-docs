@@ -67,4 +67,3 @@ titulaire des droits d'auteur et toute utilisation requiert une autorisation éc
 ## Contact
 
 - Site officiel : https://www.godikit.com
-- Dépôt : https://gitee.com/lentiancn/godikit-docs

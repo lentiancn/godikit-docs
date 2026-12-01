@@ -67,4 +67,3 @@ License)** อนุญาตให้อ่านเพื่อการใช
 ## การติดต่อ
 
 - เว็บไซต์ทางการ: https://www.godikit.com
-- ที่อยู่ที่เก็บ: https://gitee.com/lentiancn/godikit-docs

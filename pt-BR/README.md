@@ -69,4 +69,3 @@ uso.
 ## Contato
 
 - Site oficial: https://www.godikit.com
-- Repositório: https://gitee.com/lentiancn/godikit-docs

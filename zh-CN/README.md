@@ -63,4 +63,3 @@
 ## 联系方式
 
 - 官方网站：https://www.godikit.com
-- 仓库地址：https://gitee.com/lentiancn/godikit-docs

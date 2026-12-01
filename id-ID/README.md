@@ -68,4 +68,3 @@ hak cipta dan penggunaan apa pun memerlukan izin tertulis terlebih dahulu.
 ## Kontak
 
 - Situs resmi: https://www.godikit.com
-- Repositori: https://gitee.com/lentiancn/godikit-docs

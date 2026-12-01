@@ -69,4 +69,3 @@ schriftliche Genehmigung.
 ## Kontakt
 
 - Offizielle Website: https://www.godikit.com
-- Repository: https://gitee.com/lentiancn/godikit-docs

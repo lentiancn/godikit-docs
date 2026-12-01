@@ -67,4 +67,3 @@
 ## 문의처
 
 - 공식 웹사이트: https://www.godikit.com
-- 저장소 주소: https://gitee.com/lentiancn/godikit-docs

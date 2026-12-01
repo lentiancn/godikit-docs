@@ -1,14 +1,10 @@
-# 许可协议 / License
+# License
 
-本仓库采用**专有许可协议**，仅授权个人非商业阅读使用，禁止任何形式的复制、修改、
-分发与再授权。
+This repository is governed by a **proprietary license** that grants personal,
+non-commercial reading only. No copying, modification, distribution, or sublicensing
+is permitted.
 
-- [简体中文 (zh-CN)](./zh-CN/LICENSE)
-- [繁體中文 (zh-TW)](./zh-TW/LICENSE)
 - [English (en-US)](./en-US/LICENSE)
-- [العربية (ar-SA)](./ar-SA/LICENSE)
-- [বাংলা (bn-BD)](./bn-BD/LICENSE)
-- [Deutsch (de-DE)](./de-DE/LICENSE)
 - [Español (es-ES)](./es-ES/LICENSE)
 - [Français (fr-FR)](./fr-FR/LICENSE)
 - [हिन्दी (hi-IN)](./hi-IN/LICENSE)
@@ -26,5 +22,10 @@
 - [Türkçe (tr-TR)](./tr-TR/LICENSE)
 - [اردو (ur-PK)](./ur-PK/LICENSE)
 - [Tiếng Việt (vi-VN)](./vi-VN/LICENSE)
+- [简体中文 (zh-CN)](./zh-CN/LICENSE)
+- [繁體中文 (zh-TW)](./zh-TW/LICENSE)
+- [العربية (ar-SA)](./ar-SA/LICENSE)
+- [বাংলা (bn-BD)](./bn-BD/LICENSE)
+- [Deutsch (de-DE)](./de-DE/LICENSE)
 
-版权声明 / Copyright：[COPYRIGHT](./COPYRIGHT)
+Copyright notice: [COPYRIGHT](./COPYRIGHT)

@@ -69,4 +69,3 @@ API संदर्भ, नमूना कोड और सहायक सा�
 ## संपर्क
 
 - आधिकारिक वेबसाइट: https://www.godikit.com
-- रिपॉज़िटरी पता: https://gitee.com/lentiancn/godikit-docs

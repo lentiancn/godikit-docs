@@ -69,4 +69,3 @@
 ## Контакты
 
 - Официальный сайт: https://www.godikit.com
-- Адрес репозитория: https://gitee.com/lentiancn/godikit-docs

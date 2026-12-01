@@ -66,4 +66,3 @@
 ## التواصل
 
 - الموقع الرسمي: https://www.godikit.com
-- المستودع: https://gitee.com/lentiancn/godikit-docs

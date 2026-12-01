@@ -68,4 +68,3 @@
 ## رابطہ
 
 - سرکاری ویب سائٹ: https://www.godikit.com
-- ذخیرے کا پتہ: https://gitee.com/lentiancn/godikit-docs

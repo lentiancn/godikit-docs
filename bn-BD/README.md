@@ -66,4 +66,3 @@ API রেফারেন্স, নমুনা কোড এবং সহা�
 ## যোগাযোগ
 
 - অফিসিয়াল ওয়েবসাইট: https://www.godikit.com
-- রিপোজিটরি: https://gitee.com/lentiancn/godikit-docs

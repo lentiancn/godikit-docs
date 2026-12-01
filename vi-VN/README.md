@@ -68,4 +68,3 @@ của chủ sở hữu bản quyền; việc sử dụng phải được cho ph�
 ## Liên hệ
 
 - Trang web chính thức: https://www.godikit.com
-- Địa chỉ kho lưu trữ: https://gitee.com/lentiancn/godikit-docs

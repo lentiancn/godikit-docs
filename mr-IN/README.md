@@ -68,4 +68,3 @@ API संदर्भ, नमुना कोड आणि सोबतची �
 ## संपर्क
 
 - अधिकृत वेबसाइट: https://www.godikit.com
-- रिपॉझिटरी: https://gitee.com/lentiancn/godikit-docs

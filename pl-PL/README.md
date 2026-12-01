@@ -68,4 +68,3 @@ autorskich i wymagają uprzedniej pisemnej zgody na jakiekolwiek wykorzystanie.
 ## Kontakt
 
 - Oficjalna strona internetowa: https://www.godikit.com
-- Repozytorium: https://gitee.com/lentiancn/godikit-docs

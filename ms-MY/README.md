@@ -68,4 +68,3 @@ memerlukan kebenaran bertulis terdahulu untuk sebarang penggunaan.
 ## Hubungi
 
 - Laman web rasmi: https://www.godikit.com
-- Repositori: https://gitee.com/lentiancn/godikit-docs
