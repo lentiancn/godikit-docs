@@ -50,13 +50,6 @@ referensi API, contoh kode, dan materi pendukung.
 └── LICENSE            # Lisensi (indeks multibahasa)
 ```
 
-## Berkontribusi
-
-1. Fork repositori ini
-2. Buat branch `feat_xxx`
-3. Commit perubahan
-4. Buat Pull Request
-
 ## Lisensi dan Hak Cipta
 
 Seluruh isi repositori ini tunduk pada **lisensi proprietary** yang hanya memberi izin

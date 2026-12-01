@@ -50,13 +50,6 @@ Anleitungen, API-Referenz, Beispielcode und zugehörigen Materialien.
 └── LICENSE            # Lizenz (mehrsprachiger Index)
 ```
 
-## Mitwirken
-
-1. Dieses Repository forken
-2. Einen `feat_xxx`-Branch anlegen
-3. Änderungen committen
-4. Einen Pull Request eröffnen
-
 ## Lizenz und Copyright
 
 Alle Inhalte dieses Repository unterliegen einer **proprietären Lizenz**, die ausschließlich

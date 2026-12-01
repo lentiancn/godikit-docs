@@ -50,13 +50,6 @@ API reference, sample code, and accompanying assets.
 └── LICENSE            # License (multilingual index)
 ```
 
-## Contributing
-
-1. Fork this repository
-2. Create a `feat_xxx` branch
-3. Commit your changes
-4. Open a Pull Request
-
 ## License and Copyright
 
 All contents in this repository are governed by a **proprietary license** that grants

@@ -50,13 +50,6 @@ API, kod contoh dan aset sokongan.
 └── LICENSE            # Lesen (indeks berbilang bahasa)
 ```
 
-## Menyumbang
-
-1. Fork repositori ini
-2. Cipta cabang `feat_xxx`
-3. Hantar perubahan anda
-4. Buka Pull Request
-
 ## Lesen dan Hak Cipta
 
 Semua kandungan dalam repositori ini tertakluk kepada **lesen proprietari** yang

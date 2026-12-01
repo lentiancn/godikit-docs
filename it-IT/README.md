@@ -50,13 +50,6 @@ d'uso, riferimento delle API, codice di esempio e materiali di supporto.
 └── LICENSE            # Licenza (indice multilingue)
 ```
 
-## Contributi
-
-1. Fare fork di questo repository
-2. Creare un branch `feat_xxx`
-3. Effettuare il commit delle modifiche
-4. Aprire una Pull Request
-
 ## Licenza e diritto d'autore
 
 Tutti i contenuti di questo repository sono regolati da una **licenza proprietaria** che

@@ -50,13 +50,6 @@ API, przykładowy kod oraz materiały towarzyszące.
 └── LICENSE            # Licencja (indeks wielojęzyczny)
 ```
 
-## Udział w projekcie
-
-1. Wyforkuj to repozytorium
-2. Utwórz gałąź `feat_xxx`
-3. Zatwierdź swoje zmiany
-4. Otwórz Pull Request
-
 ## Licencja i prawa autorskie
 
 Cała zawartość tego repozytorium jest objęta **licencją zastrzeżoną**, która przyznaje

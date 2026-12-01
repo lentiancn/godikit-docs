@@ -50,13 +50,6 @@ Bu depo, GodiKit dokümanlarının kaynak kodudur; kullanım kılavuzlarını, A
 └── LICENSE            # Lisans sözleşmesi (diller dizini)
 ```
 
-## Katkıda Bulunma
-
-1. Bu depoyu Fork edin
-2. `feat_xxx` adlı bir dal oluşturun
-3. Kodunuzu gönderin
-4. Bir Pull Request oluşturun
-
 ## Lisans ve Telif
 
 Bu deponun içeriği **özel lisans sözleşmesi** ile sunulmaktadır; yalnızca kişisel

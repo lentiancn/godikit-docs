@@ -50,13 +50,6 @@ cứu API, mã ví dụ và các tài liệu đi kèm.
 └── LICENSE            # Thỏa thuận cấp phép (danh mục ngôn ngữ)
 ```
 
-## Đóng góp
-
-1. Fork kho lưu trữ này
-2. Tạo nhánh `feat_xxx`
-3. Commit mã nguồn
-4. Tạo Pull Request
-
 ## Giấy phép và bản quyền
 
 Nội dung của kho lưu trữ này được cung cấp theo **thỏa thuận cấp phép độc quyền

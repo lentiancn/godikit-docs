@@ -50,13 +50,6 @@ gebruikshandleidingen, API-referentie, voorbeeldcode en bijbehorende materialen.
 └── LICENSE            # Licentie (meertalige index)
 ```
 
-## Bijdragen
-
-1. Fork deze repository
-2. Maak een `feat_xxx`-branch aan
-3. Commit uw wijzigingen
-4. Open een Pull Request
-
 ## Licentie en copyright
 
 Alle inhoud in deze repository is onderworpen aan een **eigen licentie** (proprietary

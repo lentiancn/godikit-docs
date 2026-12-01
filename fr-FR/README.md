@@ -50,13 +50,6 @@ de l'API, exemples de code et ressources associées.
 └── LICENSE            # Licence (index multilingue)
 ```
 
-## Contribuer
-
-1. Forkez ce dépôt
-2. Créez une branche `feat_xxx`
-3. Commitez vos modifications
-4. Ouvrez une Pull Request
-
 ## Licence et droits d'auteur
 
 L'ensemble du contenu de ce dépôt est régi par une **licence propriétaire** qui n'autorise que
