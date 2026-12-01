@@ -58,8 +58,8 @@ A square, padded variant of the vector logo for use as a browser tab icon.
 Icons rendered from the SVG favicon.
 
 - `favicon-*.png`: transparent background, for browser tabs and PWA manifests
-- `apple-touch-icon.png` (180 × 180) and `tile-150x150.png` (150 × 150): opaque white
-  background, for iOS home screen and Windows / Android tiles
+- `apple-touch-icon-180x180.png` (180 × 180) and `tile-150x150.png` (150 × 150): opaque
+  white background, for iOS home screen and Windows / Android tiles
 - `favicon.ico`: multi-resolution icon (16 / 32 / 48 / 64) for legacy browser support
 
 ```html
@@ -67,7 +67,7 @@ Icons rendered from the SVG favicon.
 <link rel="icon" type="image/png" sizes="32x32"   href="/images/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="48x48"   href="/images/favicon-48x48.png">
 <link rel="icon" type="image/png" sizes="64x64"   href="/images/favicon-64x64.png">
-<link rel="apple-touch-icon" sizes="180x180"      href="/images/apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="180x180"      href="/images/apple-touch-icon-180x180.png">
 <link rel="icon" type="image/png" sizes="150x150" href="/images/tile-150x150.png">
 ```
 
@@ -92,3 +92,4 @@ Icons rendered from the SVG favicon.
 | `web/apple-touch-icon-180x180.png` | iOS home screen icon, opaque white background | 180 × 180 |
 | `web/tile-150x150.png` | Platform tile icon, opaque white background | 150 × 150 |
 | `web/favicon.ico` | Multi-resolution icon (16 / 32 / 48 / 64) | — |
+| `android/` | Android launcher icon resources | — |
