@@ -11,10 +11,10 @@ referencia de la API, código de ejemplo y materiales complementarios.
 
 ## Acerca de GodiKit
 
-| Elemento            | Información                                         |
-|---------------------|-----------------------------------------------------|
+| Elemento            | Información                                        |
+|---------------------|----------------------------------------------------|
 | Nombre del producto | GodiKit                                            |
-| Fecha de creación   | 1 de diciembre de 2026                               |
+| Fecha de creación   | 1 de diciembre de 2026                             |
 | Sitio web oficial   | [https://www.godikit.com](https://www.godikit.com) |
 | Creador             | Len (田隆)                                           |
 

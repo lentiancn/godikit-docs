@@ -11,12 +11,12 @@ Bu depo, GodiKit dokümanlarının kaynak kodudur; kullanım kılavuzlarını, A
 
 ## GodiKit Hakkında
 
-| Öğe                 | Bilgi                                                |
-|---------------------|------------------------------------------------------|
-| Ürün adı            | GodiKit                                               |
-| Kuruluş tarihi      | 1 Aralık 2026                                        |
-| Resmî web sitesi    | [https://www.godikit.com](https://www.godikit.com)   |
-| Yaratıcı            | Len (田隆)                                            |
+| Öğe              | Bilgi                                              |
+|------------------|----------------------------------------------------|
+| Ürün adı         | GodiKit                                            |
+| Kuruluş tarihi   | 1 Aralık 2026                                      |
+| Resmî web sitesi | [https://www.godikit.com](https://www.godikit.com) |
+| Yaratıcı         | Len (田隆)                                           |
 
 ## Dizin Yapısı
 

@@ -11,12 +11,12 @@ gebruikshandleidingen, API-referentie, voorbeeldcode en bijbehorende materialen.
 
 ## Over GodiKit
 
-| Item | Gegevens |
-| --- | --- |
-| Productnaam | GodiKit |
-| Oprichtingsdatum | 1 december 2026 |
+| Item              | Gegevens                                           |
+|-------------------|----------------------------------------------------|
+| Productnaam       | GodiKit                                            |
+| Oprichtingsdatum  | 1 december 2026                                    |
 | Officiële website | [https://www.godikit.com](https://www.godikit.com) |
-| Maker | Len (田隆) |
+| Maker             | Len (田隆)                                           |
 
 ## Directorystructuur
 

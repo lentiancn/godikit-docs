@@ -2,7 +2,8 @@
 
 > Repositório oficial de documentação do GodiKit
 
-Português (Brasil) | [Русский](../ru-RU/README.md) | [ไทย](../th-TH/README.md) | [Türkçe](../tr-TR/README.md) | [اردو](../ur-PK/README.md) | [Tiếng Việt](../vi-VN/README.md) | [简体中文](../zh-CN/README.md) | [繁體中文](../zh-TW/README.md) | [العربية](../ar-SA/README.md) | [বাংলা](../bn-BD/README.md) | [Deutsch](../de-DE/README.md) | [English](../en-US/README.md) | [Español](../es-ES/README.md) | [Français](../fr-FR/README.md) | [हिन्दी](../hi-IN/README.md) | [Bahasa Indonesia](../id-ID/README.md) | [Italiano](../it-IT/README.md) | [日本語](../ja-JP/README.md) | [한국어](../ko-KR/README.md) | [मराठी](../mr-IN/README.md) | [Bahasa Melayu](../ms-MY/README.md) | [Nederlands](../nl-NL/README.md) | [Polski](../pl-PL/README.md)
+Português (
+Brasil) | [Русский](../ru-RU/README.md) | [ไทย](../th-TH/README.md) | [Türkçe](../tr-TR/README.md) | [اردو](../ur-PK/README.md) | [Tiếng Việt](../vi-VN/README.md) | [简体中文](../zh-CN/README.md) | [繁體中文](../zh-TW/README.md) | [العربية](../ar-SA/README.md) | [বাংলা](../bn-BD/README.md) | [Deutsch](../de-DE/README.md) | [English](../en-US/README.md) | [Español](../es-ES/README.md) | [Français](../fr-FR/README.md) | [हिन्दी](../hi-IN/README.md) | [Bahasa Indonesia](../id-ID/README.md) | [Italiano](../it-IT/README.md) | [日本語](../ja-JP/README.md) | [한국어](../ko-KR/README.md) | [मराठी](../mr-IN/README.md) | [Bahasa Melayu](../ms-MY/README.md) | [Nederlands](../nl-NL/README.md) | [Polski](../pl-PL/README.md)
 
 ## Introdução
 
@@ -11,12 +12,12 @@ uso, referência de API, código de exemplo e materiais de apoio.
 
 ## Sobre o GodiKit
 
-| Item | Informação |
-| --- | --- |
-| Nome do produto | GodiKit |
-| Data de fundação | 1 de dezembro de 2026 |
-| Site oficial | [https://www.godikit.com](https://www.godikit.com) |
-| Criador | Len (田隆) |
+| Item             | Informação                                         |
+|------------------|----------------------------------------------------|
+| Nome do produto  | GodiKit                                            |
+| Data de fundação | 1 de dezembro de 2026                              |
+| Site oficial     | [https://www.godikit.com](https://www.godikit.com) |
+| Criador          | Len (田隆)                                           |
 
 ## Estrutura de diretórios
 

@@ -38,6 +38,7 @@ applications such as single-color printing or embossing.
 The vector logo, used as a browser tab icon.
 
 ```html
+
 <link href="/images/favicon.svg" rel="icon" sizes="any" type="image/svg+xml">
 ```
 
@@ -56,32 +57,34 @@ Icons rendered from the SVG favicon.
 - `favicon.ico`: multi-resolution icon (16 / 32 / 48 / 64) for legacy browser support
 
 ```html
-<link rel="icon" type="image/png" sizes="16x16"   href="/images/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32"   href="/images/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="48x48"   href="/images/favicon-48x48.png">
-<link rel="icon" type="image/png" sizes="64x64"   href="/images/favicon-64x64.png">
-<link rel="apple-touch-icon" sizes="180x180"      href="/images/apple-touch-icon-180x180.png">
+
+<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/images/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="64x64" href="/images/favicon-64x64.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-180x180.png">
 <link rel="icon" type="image/png" sizes="150x150" href="/images/tile-150x150.png">
 ```
 
 ```html
+
 <link href="/favicon.ico" rel="icon" sizes="16x16 32x32 48x64" type="image/x-icon">
 ```
 
 ## File List
 
-| File | Description | Dimensions |
-|------|-------------|------------|
-| `1.child-original-artwork.jpg` | Child's original hand-drawn artwork | 1279 × 1706 |
-| `2.logo-original-color-1024x1024.jpg` | Current logo, color (JPEG version) | 1024 × 1024 |
-| `2.logo-original-color-1024x1024.png` | Current logo, color (PNG version, lossless) | 1024 × 1024 |
-| `2.logo-original-mono-1024x1024.jpg` | Current logo, black & white (JPEG version) | 1024 × 1024 |
-| `web/favicon.svg` | Vector logo used as the site icon | 1000 × 1000 |
-| `web/favicon-16x16.png` | Raster favicon, transparent background | 16 × 16 |
-| `web/favicon-32x32.png` | Raster favicon, transparent background | 32 × 32 |
-| `web/favicon-48x48.png` | Raster favicon, transparent background | 48 × 48 |
-| `web/favicon-64x64.png` | Raster favicon, transparent background | 64 × 64 |
-| `web/apple-touch-icon-180x180.png` | iOS home screen icon, opaque white background | 180 × 180 |
-| `web/tile-150x150.png` | Platform tile icon, opaque white background | 150 × 150 |
-| `web/favicon.ico` | Multi-resolution icon (16 / 32 / 48 / 64) | — |
-| `android/` | Android launcher icon resources | — |
+| File                                  | Description                                   | Dimensions  |
+|---------------------------------------|-----------------------------------------------|-------------|
+| `1.child-original-artwork.jpg`        | Child's original hand-drawn artwork           | 1279 × 1706 |
+| `2.logo-original-color-1024x1024.jpg` | Current logo, color (JPEG version)            | 1024 × 1024 |
+| `2.logo-original-color-1024x1024.png` | Current logo, color (PNG version, lossless)   | 1024 × 1024 |
+| `2.logo-original-mono-1024x1024.jpg`  | Current logo, black & white (JPEG version)    | 1024 × 1024 |
+| `web/favicon.svg`                     | Vector logo used as the site icon             | 1000 × 1000 |
+| `web/favicon-16x16.png`               | Raster favicon, transparent background        | 16 × 16     |
+| `web/favicon-32x32.png`               | Raster favicon, transparent background        | 32 × 32     |
+| `web/favicon-48x48.png`               | Raster favicon, transparent background        | 48 × 48     |
+| `web/favicon-64x64.png`               | Raster favicon, transparent background        | 64 × 64     |
+| `web/apple-touch-icon-180x180.png`    | iOS home screen icon, opaque white background | 180 × 180   |
+| `web/tile-150x150.png`                | Platform tile icon, opaque white background   | 150 × 150   |
+| `web/favicon.ico`                     | Multi-resolution icon (16 / 32 / 48 / 64)     | —           |
+| `android/`                            | Android launcher icon resources               | —           |

@@ -11,12 +11,12 @@ Anleitungen, API-Referenz, Beispielcode und zugehörigen Materialien.
 
 ## Über GodiKit
 
-| Element          | Information                                         |
-|------------------|-----------------------------------------------------|
-| Produktname      | GodiKit                                            |
-| Gründungsdatum   | 1. Dezember 2026                                   |
+| Element            | Information                                        |
+|--------------------|----------------------------------------------------|
+| Produktname        | GodiKit                                            |
+| Gründungsdatum     | 1. Dezember 2026                                   |
 | Offizielle Website | [https://www.godikit.com](https://www.godikit.com) |
-| Ersteller        | Len (田隆)                                           |
+| Ersteller          | Len (田隆)                                           |
 
 ## Verzeichnisstruktur
 

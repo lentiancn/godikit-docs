@@ -2,7 +2,8 @@
 
 > Repositori dokumentasi resmi GodiKit
 
-Bahasa Indonesia | [Italiano](../it-IT/README.md) | [日本語](../ja-JP/README.md) | [한국어](../ko-KR/README.md) | [मराठी](../mr-IN/README.md) | [Bahasa Melayu](../ms-MY/README.md) | [Nederlands](../nl-NL/README.md) | [Polski](../pl-PL/README.md) | [Português (Brasil)](../pt-BR/README.md) | [Русский](../ru-RU/README.md) | [ไทย](../th-TH/README.md) | [Türkçe](../tr-TR/README.md) | [اردو](../ur-PK/README.md) | [Tiếng Việt](../vi-VN/README.md) | [简体中文](../zh-CN/README.md) | [繁體中文](../zh-TW/README.md) | [العربية](../ar-SA/README.md) | [বাংলা](../bn-BD/README.md) | [Deutsch](../de-DE/README.md) | [English](../en-US/README.md) | [Español](../es-ES/README.md) | [Français](../fr-FR/README.md) | [हिन्दी](../hi-IN/README.md)
+Bahasa
+Indonesia | [Italiano](../it-IT/README.md) | [日本語](../ja-JP/README.md) | [한국어](../ko-KR/README.md) | [मराठी](../mr-IN/README.md) | [Bahasa Melayu](../ms-MY/README.md) | [Nederlands](../nl-NL/README.md) | [Polski](../pl-PL/README.md) | [Português (Brasil)](../pt-BR/README.md) | [Русский](../ru-RU/README.md) | [ไทย](../th-TH/README.md) | [Türkçe](../tr-TR/README.md) | [اردو](../ur-PK/README.md) | [Tiếng Việt](../vi-VN/README.md) | [简体中文](../zh-CN/README.md) | [繁體中文](../zh-TW/README.md) | [العربية](../ar-SA/README.md) | [বাংলা](../bn-BD/README.md) | [Deutsch](../de-DE/README.md) | [English](../en-US/README.md) | [Español](../es-ES/README.md) | [Français](../fr-FR/README.md) | [हिन्दी](../hi-IN/README.md)
 
 ## Pendahuluan
 
@@ -11,12 +12,12 @@ referensi API, contoh kode, dan materi pendukung.
 
 ## Tentang GodiKit
 
-| Item | Keterangan |
-| --- | --- |
-| Nama produk | GodiKit |
-| Tanggal didirikan | 1 Desember 2026 |
-| Situs resmi | [https://www.godikit.com](https://www.godikit.com) |
-| Pembuat | Len (田隆) |
+| Item              | Keterangan                                         |
+|-------------------|----------------------------------------------------|
+| Nama produk       | GodiKit                                            |
+| Tanggal didirikan | 1 Desember 2026                                    |
+| Situs resmi       | [https://www.godikit.com](https://www.godikit.com) |
+| Pembuat           | Len (田隆)                                           |
 
 ## Struktur Direktori
 

@@ -2,7 +2,8 @@
 
 > Kho tài liệu chính thức của GodiKit
 
-Tiếng Việt | [简体中文](../zh-CN/README.md) | [繁體中文](../zh-TW/README.md) | [العربية](../ar-SA/README.md) | [বাংলা](../bn-BD/README.md) | [Deutsch](../de-DE/README.md) | [English](../en-US/README.md) | [Español](../es-ES/README.md) | [Français](../fr-FR/README.md) | [हिन्दी](../hi-IN/README.md) | [Bahasa Indonesia](../id-ID/README.md) | [Italiano](../it-IT/README.md) | [日本語](../ja-JP/README.md) | [한국어](../ko-KR/README.md) | [मराठी](../mr-IN/README.md) | [Bahasa Melayu](../ms-MY/README.md) | [Nederlands](../nl-NL/README.md) | [Polski](../pl-PL/README.md) | [Português (Brasil)](../pt-BR/README.md) | [Русский](../ru-RU/README.md) | [ไทย](../th-TH/README.md) | [Türkçe](../tr-TR/README.md) | [اردو](../ur-PK/README.md)
+Tiếng
+Việt | [简体中文](../zh-CN/README.md) | [繁體中文](../zh-TW/README.md) | [العربية](../ar-SA/README.md) | [বাংলা](../bn-BD/README.md) | [Deutsch](../de-DE/README.md) | [English](../en-US/README.md) | [Español](../es-ES/README.md) | [Français](../fr-FR/README.md) | [हिन्दी](../hi-IN/README.md) | [Bahasa Indonesia](../id-ID/README.md) | [Italiano](../it-IT/README.md) | [日本語](../ja-JP/README.md) | [한국어](../ko-KR/README.md) | [मराठी](../mr-IN/README.md) | [Bahasa Melayu](../ms-MY/README.md) | [Nederlands](../nl-NL/README.md) | [Polski](../pl-PL/README.md) | [Português (Brasil)](../pt-BR/README.md) | [Русский](../ru-RU/README.md) | [ไทย](../th-TH/README.md) | [Türkçe](../tr-TR/README.md) | [اردو](../ur-PK/README.md)
 
 ## Giới thiệu
 
@@ -11,12 +12,12 @@ cứu API, mã ví dụ và các tài liệu đi kèm.
 
 ## Giới thiệu về GodiKit
 
-| Mục            | Thông tin                                            |
-|----------------|------------------------------------------------------|
-| Tên sản phẩm   | GodiKit                                               |
-| Ngày thành lập | 1 tháng 12 năm 2026                                   |
+| Mục                  | Thông tin                                          |
+|----------------------|----------------------------------------------------|
+| Tên sản phẩm         | GodiKit                                            |
+| Ngày thành lập       | 1 tháng 12 năm 2026                                |
 | Trang web chính thức | [https://www.godikit.com](https://www.godikit.com) |
-| Người tạo      | Len (田隆)                                            |
+| Người tạo            | Len (田隆)                                           |
 
 ## Cấu trúc thư mục
 

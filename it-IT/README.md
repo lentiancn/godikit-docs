@@ -11,12 +11,12 @@ d'uso, riferimento delle API, codice di esempio e materiali di supporto.
 
 ## Informazioni su GodiKit
 
-| Voce | Dettaglio |
-| --- | --- |
-| Nome del prodotto | GodiKit |
-| Data di fondazione | 1 dicembre 2026 |
-| Sito ufficiale | [https://www.godikit.com](https://www.godikit.com) |
-| Autore | Len (田隆) |
+| Voce               | Dettaglio                                          |
+|--------------------|----------------------------------------------------|
+| Nome del prodotto  | GodiKit                                            |
+| Data di fondazione | 1 dicembre 2026                                    |
+| Sito ufficiale     | [https://www.godikit.com](https://www.godikit.com) |
+| Autore             | Len (田隆)                                           |
 
 ## Struttura delle directory
 
