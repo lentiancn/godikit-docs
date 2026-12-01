@@ -50,18 +50,6 @@ cứu API, mã ví dụ và các tài liệu đi kèm.
 └── LICENSE            # Thỏa thuận cấp phép (danh mục ngôn ngữ)
 ```
 
-## Xem trước cục bộ
-
-Sau khi sao chép kho lưu trữ, hãy chuyển vào thư mục của ngôn ngữ đã chọn:
-
-```bash
-git clone git@gitee.com:lentiancn/godikit-docs.git
-cd godikit-docs/vi-VN    # hoặc zh-CN / en-US
-```
-
-Tài liệu được viết bằng Markdown, nên có thể xem trước bằng bất kỳ trình đọc Markdown
-hay công cụ tạo trang tĩnh nào.
-
 ## Đóng góp
 
 1. Fork kho lưu trữ này

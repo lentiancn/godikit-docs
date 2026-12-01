@@ -49,17 +49,6 @@
 └── LICENSE            # 许可协议（多语言索引）
 ```
 
-## 本地预览
-
-克隆仓库后，按所选语言进入对应目录：
-
-```bash
-git clone git@gitee.com:lentiancn/godikit-docs.git
-cd godikit-docs/zh-CN    # 或其它 22 种语言目录
-```
-
-文档以 Markdown 编写，可直接使用任意 Markdown 阅读器或静态站点生成工具预览。
-
 ## 参与贡献
 
 1. Fork 本仓库

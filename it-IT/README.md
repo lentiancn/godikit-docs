@@ -50,18 +50,6 @@ d'uso, riferimento delle API, codice di esempio e materiali di supporto.
 └── LICENSE            # Licenza (indice multilingue)
 ```
 
-## Anteprima locale
-
-Dopo aver clonato il repository, entrare nella directory della lingua scelta:
-
-```bash
-git clone git@gitee.com:lentiancn/godikit-docs.git
-cd godikit-docs/it-IT    # oppure zh-CN / en-US
-```
-
-La documentazione è scritta in Markdown e può essere visualizzata con qualsiasi
-lettore Markdown o generatore di siti statici.
-
 ## Contributi
 
 1. Fare fork di questo repository

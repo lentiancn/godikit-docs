@@ -50,18 +50,6 @@
 └── LICENSE            # 라이선스(다국어 색인)
 ```
 
-## 로컬 미리보기
-
-저장소를 복제한 후 사용할 언어에 해당하는 디렉터리로 이동하십시오.
-
-```bash
-git clone git@gitee.com:lentiancn/godikit-docs.git
-cd godikit-docs/ko-KR    # 또는 zh-CN / en-US
-```
-
-문서는 Markdown으로 작성되었으므로, 임의의 Markdown 리더나 정적 사이트 생성 도구로
-미리 볼 수 있습니다.
-
 ## 기여하기
 
 1. 본 저장소를 Fork합니다

@@ -50,18 +50,6 @@ gebruikshandleidingen, API-referentie, voorbeeldcode en bijbehorende materialen.
 └── LICENSE            # Licentie (meertalige index)
 ```
 
-## Lokale preview
-
-Kloon de repository en ga naar de map van uw taal:
-
-```bash
-git clone git@gitee.com:lentiancn/godikit-docs.git
-cd godikit-docs/nl-NL    # of zh-CN / en-US
-```
-
-De documentatie is geschreven in Markdown en kan met elke Markdown-lezer of statische
-sitegenerator worden bekeken.
-
 ## Bijdragen
 
 1. Fork deze repository

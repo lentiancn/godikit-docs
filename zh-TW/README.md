@@ -49,17 +49,6 @@
 └── LICENSE            # 授權協議（多語言索引）
 ```
 
-## 本機預覽
-
-複製倉庫後，依所選語言進入對應目錄：
-
-```bash
-git clone git@gitee.com:lentiancn/godikit-docs.git
-cd godikit-docs/zh-TW    # 或其它 22 種語言目錄
-```
-
-文件以 Markdown 撰寫，可直接使用任意 Markdown 閱讀器或靜態網站產生工具預覽。
-
 ## 參與貢獻
 
 1. Fork 本倉庫

@@ -50,18 +50,6 @@ API, przykładowy kod oraz materiały towarzyszące.
 └── LICENSE            # Licencja (indeks wielojęzyczny)
 ```
 
-## Lokalny podgląd
-
-Po sklonowaniu repozytorium przejdź do katalogu wybranego języka:
-
-```bash
-git clone git@gitee.com:lentiancn/godikit-docs.git
-cd godikit-docs/pl-PL    # lub zh-CN / en-US
-```
-
-Dokumentacja jest napisana w formacie Markdown i może być wyświetlana dowolną
-przeglądarką dokumentów Markdown lub statycznym generatorem witryn.
-
 ## Udział w projekcie
 
 1. Wyforkuj to repozytorium

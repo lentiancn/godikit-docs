@@ -50,18 +50,6 @@ API, kod contoh dan aset sokongan.
 └── LICENSE            # Lesen (indeks berbilang bahasa)
 ```
 
-## pratonton Tempatan
-
-Selepas mengklon repositori, masukkan direktori bahasa yang anda pilih:
-
-```bash
-git clone git@gitee.com:lentiancn/godikit-docs.git
-cd godikit-docs/ms-MY    # atau zh-CN / en-US
-```
-
-Dokumentasi ini ditulis dalam Markdown dan boleh dipratonton dengan mana-mana pembaca
-Markdown atau penjana laman statik.
-
 ## Menyumbang
 
 1. Fork repositori ini

@@ -50,18 +50,6 @@ Bu depo, GodiKit dokümanlarının kaynak kodudur; kullanım kılavuzlarını, A
 └── LICENSE            # Lisans sözleşmesi (diller dizini)
 ```
 
-## Yerel Önizleme
-
-Depoyu klonladıktan sonra seçtiğiniz dile ait dizine girin:
-
-```bash
-git clone git@gitee.com:lentiancn/godikit-docs.git
-cd godikit-docs/tr-TR    # veya zh-CN / en-US
-```
-
-Dokümanlar Markdown biçiminde yazılmıştır; önizlemek için herhangi bir Markdown
-okuyucu ya da statik site oluşturucu kullanılabilir.
-
 ## Katkıda Bulunma
 
 1. Bu depoyu Fork edin

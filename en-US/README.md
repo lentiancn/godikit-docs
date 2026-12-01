@@ -50,18 +50,6 @@ API reference, sample code, and accompanying assets.
 └── LICENSE            # License (multilingual index)
 ```
 
-## Local Preview
-
-Clone the repository and enter the directory for your language:
-
-```bash
-git clone git@gitee.com:lentiancn/godikit-docs.git
-cd godikit-docs/en-US    # or any of the other 22 language directories
-```
-
-The documentation is written in Markdown and can be previewed with any Markdown reader
-or static site generator.
-
 ## Contributing
 
 1. Fork this repository

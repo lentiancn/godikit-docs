@@ -50,18 +50,6 @@
 └── LICENSE            # ライセンス（多言語インデックス）
 ```
 
-## ローカルでのプレビュー
-
-リポジトリをクローンし、お使いの言語に対応するディレクトリに移動してください。
-
-```bash
-git clone git@gitee.com:lentiancn/godikit-docs.git
-cd godikit-docs/ja-JP    # または zh-CN / en-US
-```
-
-ドキュメントは Markdown で記述されているため、任意の Markdown リーダーまたは
-静的サイトジェネレータでプレビューできます。
-
 ## コントリビューション
 
 1. 本リポジトリを Fork する

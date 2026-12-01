@@ -50,18 +50,6 @@ referensi API, contoh kode, dan materi pendukung.
 └── LICENSE            # Lisensi (indeks multibahasa)
 ```
 
-## Pratinjau Lokal
-
-Setelah mengkloning repositori, masuklah ke direktori bahasa yang dipilih:
-
-```bash
-git clone git@gitee.com:lentiancn/godikit-docs.git
-cd godikit-docs/id-ID    # atau zh-CN / en-US
-```
-
-Dokumentasi ditulis dalam Markdown dan dapat dipratinjau dengan pembaca Markdown
-apa pun atau generator situs statis.
-
 ## Berkontribusi
 
 1. Fork repositori ini
