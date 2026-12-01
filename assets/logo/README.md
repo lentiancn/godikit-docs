@@ -79,7 +79,7 @@ Icons rendered from the SVG favicon.
 | `2.logo-original-color-1024x1024.jpg` | Current logo, color (JPEG version)            | 1024 × 1024 |
 | `2.logo-original-color-1024x1024.png` | Current logo, color (PNG version, lossless)   | 1024 × 1024 |
 | `2.logo-original-mono-1024x1024.jpg`  | Current logo, black & white (JPEG version)    | 1024 × 1024 |
-| `web/favicon.svg`                     | Vector logo used as the site icon             | 1000 × 1000 |
+| `web/favicon.svg`                     | Vector logo used as the site icon             | 1024 × 1024 |
 | `web/favicon-16x16.png`               | Raster favicon, transparent background        | 16 × 16     |
 | `web/favicon-32x32.png`               | Raster favicon, transparent background        | 32 × 32     |
 | `web/favicon-48x48.png`               | Raster favicon, transparent background        | 48 × 48     |
