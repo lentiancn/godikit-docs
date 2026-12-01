@@ -2,12 +2,21 @@
 
 > Official documentation repository for GodiKit
 
-English | [简体中文](../README.md)
+English | [简体中文](../zh-CN/README.md) | [繁體中文](../zh-TW/README.md)
 
 ## Introduction
 
 This repository holds the source of the GodiKit documentation, including usage guides,
 API reference, sample code, and accompanying assets.
+
+## About GodiKit
+
+| Item             | Detail                                             |
+|------------------|----------------------------------------------------|
+| Product          | GodiKit                                            |
+| Founded          | December 1, 2026                                   |
+| Official website | [https://www.godikit.com](https://www.godikit.com) |
+| Creator          | Len (田隆)                                           |
 
 ## Directory Structure
 
@@ -15,7 +24,8 @@ API reference, sample code, and accompanying assets.
 .
 ├── assets/            # Images, logos, and other static resources
 ├── en-US/             # English documentation
-├── zh-CN/             # Chinese documentation
+├── zh-CN/             # Simplified Chinese documentation
+├── zh-TW/             # Traditional Chinese documentation
 ├── COPYRIGHT          # Copyright notice (multilingual index)
 └── LICENSE            # License (multilingual index)
 ```
@@ -26,7 +36,7 @@ Clone the repository and enter the directory for your language:
 
 ```bash
 git clone git@gitee.com:lentiancn/godikit-docs.git
-cd godikit-docs/en-US    # or zh-CN
+cd godikit-docs/en-US    # or zh-CN / zh-TW
 ```
 
 The documentation is written in Markdown and can be previewed with any Markdown reader
@@ -55,4 +65,5 @@ copyright owner and require prior written permission for any use.
 
 ## Contact
 
+- Official website: https://www.godikit.com
 - Repository: https://gitee.com/lentiancn/godikit-docs
