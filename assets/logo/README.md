@@ -1,53 +1,41 @@
 # GodiKit Logo
 
-GodiKit 官方标识资源，包含原始 artwork、扫描稿与矢量版本。
+Official GodiKit identity assets: the original artwork, the transcribed image, and the vector version.
 
-> 本目录下的全部内容（文字与图片）均为版权所有人的专有财产，仅供阅读参考，
-> 未经书面许可不得复制、修改、分发或用于任何其他用途。
+> All contents in this directory (including text and images) are the exclusive property
+> of the copyright owner and are provided for reading only. No copying, modification,
+> distribution, or any other use is permitted without prior written permission.
 
-## 预览
+## Preview
 
-### 1. 孩子的原始创作（Child's Original Artwork）
+### 1. Child's Original Artwork
 
-<img src="1.child-original-artwork.jpg" alt="孩子的原始创作" width="320">
+<img src="1.child-original-artwork.jpg" alt="Child's original artwork" width="320">
 
-原始手绘作品，Logo 的创意来源。
+The original hand-drawn artwork that inspired the logo.
 
-### 2. 扫描/转录稿（Logo Original）
+### 2. Logo Original
 
-<img src="2.logo-original.png" alt="Logo 原始稿" width="260">
+<img src="2.logo-original-1009x1126.png" alt="Original logo image" width="260">
 
-经整理的原始图像（1009 × 1126），包含黑、棕（头顶）、红（底部）三层色彩。
+The transcribed original image (1009 × 1126), containing three color layers: black,
+brown (top of the head), and red (bottom).
 
-### 3. 矢量版本（Logo v1 · SVG）
+### 3. Vector Version (Logo v1 · SVG)
 
-<img src="3.logo-v1.svg" alt="GodiKit Logo v1" width="260">
+<img src="3.logo-v1-941x1060.svg" alt="GodiKit Logo v1" width="260">
 
-由原始稿描摹生成的矢量图，已裁除四周白边（941 × 1060）。
+A vector tracing of the original, with the surrounding white margins trimmed
+(941 × 1060).
 
-- 颜色：黑色 `#000000`、棕色 `#83491b`（头顶）、红色 `#db0004`（底部）
-- 无外部依赖，可无损缩放，背景透明
+- Colors: black `#000000`, brown `#83491b` (top of the head), red `#db0004` (bottom)
+- No external dependencies; scales losslessly with a transparent background
 
-## 文件清单
+## File List
 
-| 文件 | 说明 | 尺寸 |
-|------|------|------|
-| `1.child-original-artwork.jpg` | 孩子的原始手绘创作 | 1279 × 1706 |
-| `2.logo-original.jpg` | 原始稿（JPG 版本） | 1009 × 1126 |
-| `2.logo-original.png` | 原始稿（PNG 版本，无损） | 1009 × 1126 |
-| `3.logo-v1.svg` | 矢量版本，裁除四周白边 | 941 × 1060 |
-
-## 使用方式
-
-在 Markdown 中直接引用：
-
-```markdown
-<img src="3.logo-v1.svg" alt="GodiKit" height="64">
-```
-
-建议优先使用 `3.logo-v1.svg`；如需位图，请从 `2.logo-original.png` 导出，
-不要直接使用未经整理的中间产物。
-
-## 相关链接
-
-- 官方网站：https://www.godikit.com
+| File | Description | Dimensions |
+|------|-------------|------------|
+| `1.child-original-artwork.jpg` | Child's original hand-drawn artwork | 1279 × 1706 |
+| `2.logo-original-1009x1126.jpg` | Original image (JPEG version) | 1009 × 1126 |
+| `2.logo-original-1009x1126.png` | Original image (PNG version, lossless) | 1009 × 1126 |
+| `3.logo-v1-941x1060.svg` | Vector version, surrounding white margins trimmed | 941 × 1060 |
