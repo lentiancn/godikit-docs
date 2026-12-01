@@ -1,6 +1,6 @@
 # GodiKit Logo
 
-Official GodiKit identity assets: the original artwork, the transcribed image, and the vector version.
+Official GodiKit identity assets: the original artwork, the transcribed image, and the current vector logo.
 
 > All contents in this directory (including text and images) are the exclusive property
 > of the copyright owner and are provided for reading only. No copying, modification,
@@ -16,39 +16,32 @@ The original hand-drawn artwork that inspired the logo.
 
 ### 2. Logo Original (Color)
 
-<img src="2.logo-original-color-939x1058.jpg" alt="Original logo image in color" width="260">
+<img src="2.logo-original-color-1024x1024.jpg" alt="Original logo image in color" width="260">
 
-The transcribed original image (939 × 1058), containing three color layers: black,
-brown (top of the head), and red (bottom).
+The current logo rendered on a square white canvas (1024 × 1024), with the artwork
+filling the full height and centered horizontally.
+
+- Colors: sky `#38bdf8`, cyan `#06b6d4`, deep teal `#0f766e`, plus a red bow tie
+- A lossless PNG version is available at `2.logo-original-color-1024x1024.png`
 
 ### 3. Logo Original (Black & White)
 
-<img src="2.logo-original-mono-939x1058.jpg" alt="Original logo image in black and white" width="260">
+<img src="2.logo-original-mono-1024x1024.jpg" alt="Original logo image in black and white" width="260">
 
-The same image converted to pure black and white (939 × 1058), for monochrome
+The same image converted to pure black and white (1024 × 1024), for monochrome
 applications such as single-color printing or embossing.
 
-### 4. Vector Version (Logo v1 · SVG)
-
-<img src="3.logo-v1-939x1058.svg" alt="GodiKit Logo v1" width="260">
-
-A vector tracing of the original, with the surrounding white margins trimmed
-(939 × 1057).
-
-- Colors: black `#000000`, brown `#83491b` (top of the head), red `#db0004` (bottom)
-- No external dependencies; scales losslessly with a transparent background
-
-### 5. Favicon (SVG)
+### 4. Favicon (SVG)
 
 <img src="web/favicon.svg" alt="GodiKit favicon" width="64">
 
-A square, padded variant of the vector logo for use as a browser tab icon.
+The vector logo, used as a browser tab icon.
 
 ```html
 <link href="/images/favicon.svg" rel="icon" sizes="any" type="image/svg+xml">
 ```
 
-### 6. Raster Icons
+### 5. Raster Icons
 
 <img src="web/favicon-32x32.png" alt="GodiKit favicon 32x32" width="32">
 <img src="web/favicon-64x64.png" alt="GodiKit favicon 64x64" width="64">
@@ -72,7 +65,7 @@ Icons rendered from the SVG favicon.
 ```
 
 ```html
-<link href="/favicon.ico" rel="icon" sizes="16x16 32x32 48x48" type="image/x-icon">
+<link href="/favicon.ico" rel="icon" sizes="16x16 32x32 48x64" type="image/x-icon">
 ```
 
 ## File List
@@ -80,11 +73,10 @@ Icons rendered from the SVG favicon.
 | File | Description | Dimensions |
 |------|-------------|------------|
 | `1.child-original-artwork.jpg` | Child's original hand-drawn artwork | 1279 × 1706 |
-| `2.logo-original-color-939x1058.jpg` | Original image, color (JPEG version) | 939 × 1058 |
-| `2.logo-original-color-939x1058.png` | Original image, color (PNG version, lossless) | 939 × 1058 |
-| `2.logo-original-mono-939x1058.jpg` | Original image, black & white (JPEG version) | 939 × 1058 |
-| `3.logo-v1-939x1058.svg` | Vector version, surrounding white margins trimmed | 939 × 1057 |
-| `web/favicon.svg` | Square favicon derived from the vector version | 1000 × 1000 |
+| `2.logo-original-color-1024x1024.jpg` | Current logo, color (JPEG version) | 1024 × 1024 |
+| `2.logo-original-color-1024x1024.png` | Current logo, color (PNG version, lossless) | 1024 × 1024 |
+| `2.logo-original-mono-1024x1024.jpg` | Current logo, black & white (JPEG version) | 1024 × 1024 |
+| `web/favicon.svg` | Vector logo used as the site icon | 1000 × 1000 |
 | `web/favicon-16x16.png` | Raster favicon, transparent background | 16 × 16 |
 | `web/favicon-32x32.png` | Raster favicon, transparent background | 32 × 32 |
 | `web/favicon-48x48.png` | Raster favicon, transparent background | 48 × 48 |
