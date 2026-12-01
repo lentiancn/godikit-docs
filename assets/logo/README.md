@@ -40,7 +40,7 @@ A vector tracing of the original, with the surrounding white margins trimmed
 
 ### 5. Favicon (SVG)
 
-<img src="favicon.svg" alt="GodiKit favicon" width="64">
+<img src="web/favicon.svg" alt="GodiKit favicon" width="64">
 
 A square, padded variant of the vector logo for use as a browser tab icon.
 
@@ -50,10 +50,10 @@ A square, padded variant of the vector logo for use as a browser tab icon.
 
 ### 6. Raster Icons
 
-<img src="favicon-32x32.png" alt="GodiKit favicon 32x32" width="32">
-<img src="favicon-64x64.png" alt="GodiKit favicon 64x64" width="64">
-<img src="apple-touch-icon.png" alt="GodiKit apple touch icon" width="90">
-<img src="tile-150x150.png" alt="GodiKit tile" width="90">
+<img src="web/favicon-32x32.png" alt="GodiKit favicon 32x32" width="32">
+<img src="web/favicon-64x64.png" alt="GodiKit favicon 64x64" width="64">
+<img src="web/apple-touch-icon-180x180.png" alt="GodiKit apple touch icon" width="90">
+<img src="web/tile-150x150.png" alt="GodiKit tile" width="90">
 
 Icons rendered from the SVG favicon.
 
@@ -84,11 +84,11 @@ Icons rendered from the SVG favicon.
 | `2.logo-original-color-939x1058.png` | Original image, color (PNG version, lossless) | 939 × 1058 |
 | `2.logo-original-mono-939x1058.jpg` | Original image, black & white (JPEG version) | 939 × 1058 |
 | `3.logo-v1-939x1058.svg` | Vector version, surrounding white margins trimmed | 939 × 1057 |
-| `favicon.svg` | Square favicon derived from the vector version | 1000 × 1000 |
-| `favicon-16x16.png` | Raster favicon, transparent background | 16 × 16 |
-| `favicon-32x32.png` | Raster favicon, transparent background | 32 × 32 |
-| `favicon-48x48.png` | Raster favicon, transparent background | 48 × 48 |
-| `favicon-64x64.png` | Raster favicon, transparent background | 64 × 64 |
-| `apple-touch-icon.png` | iOS home screen icon, opaque white background | 180 × 180 |
-| `tile-150x150.png` | Platform tile icon, opaque white background | 150 × 150 |
-| `favicon.ico` | Multi-resolution icon (16 / 32 / 48 / 64) | — |
+| `web/favicon.svg` | Square favicon derived from the vector version | 1000 × 1000 |
+| `web/favicon-16x16.png` | Raster favicon, transparent background | 16 × 16 |
+| `web/favicon-32x32.png` | Raster favicon, transparent background | 32 × 32 |
+| `web/favicon-48x48.png` | Raster favicon, transparent background | 48 × 48 |
+| `web/favicon-64x64.png` | Raster favicon, transparent background | 64 × 64 |
+| `web/apple-touch-icon-180x180.png` | iOS home screen icon, opaque white background | 180 × 180 |
+| `web/tile-150x150.png` | Platform tile icon, opaque white background | 150 × 150 |
+| `web/favicon.ico` | Multi-resolution icon (16 / 32 / 48 / 64) | — |
