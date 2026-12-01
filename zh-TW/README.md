@@ -2,7 +2,7 @@
 
 > GodiKit 官方文件仓库
 
-[English](../en-US/README.md) | [简体中文](../zh-CN/README.md) | 繁體中文
+[العربية](../ar-SA/README.md) | [বাংলা](../bn-BD/README.md) | [Deutsch](../de-DE/README.md) | [English](../en-US/README.md) | [Español](../es-ES/README.md) | [Français](../fr-FR/README.md) | [हिन्दी](../hi-IN/README.md) | [Bahasa Indonesia](../id-ID/README.md) | [Italiano](../it-IT/README.md) | [日本語](../ja-JP/README.md) | [한국어](../ko-KR/README.md) | [मराठी](../mr-IN/README.md) | [Bahasa Melayu](../ms-MY/README.md) | [Nederlands](../nl-NL/README.md) | [Polski](../pl-PL/README.md) | [Português (Brasil)](../pt-BR/README.md) | [Русский](../ru-RU/README.md) | [ไทย](../th-TH/README.md) | [Türkçe](../tr-TR/README.md) | [اردو](../ur-PK/README.md) | [Tiếng Việt](../vi-VN/README.md) | [简体中文](../zh-CN/README.md) | 繁體中文
 
 ## 介紹
 
@@ -22,7 +22,27 @@
 ```
 .
 ├── assets/            # 圖片、Logo 等靜態資源
+├── ar-SA/             # 阿拉伯文文件
+├── bn-BD/             # 孟加拉文文件
+├── de-DE/             # 德文文件
 ├── en-US/             # 英文文件
+├── es-ES/             # 西班牙文文件
+├── fr-FR/             # 法文文件
+├── hi-IN/             # 印度文文件
+├── id-ID/             # 印尼文文件
+├── it-IT/             # 義大利文文件
+├── ja-JP/             # 日文文件
+├── ko-KR/             # 韓文文件
+├── mr-IN/             # 馬拉地文文件
+├── ms-MY/             # 馬來文文件
+├── nl-NL/             # 荷蘭文文件
+├── pl-PL/             # 波蘭文文件
+├── pt-BR/             # 巴西葡萄牙文文件
+├── ru-RU/             # 俄文文件
+├── th-TH/             # 泰文文件
+├── tr-TR/             # 土耳其文文件
+├── ur-PK/             # 烏爾都文文件
+├── vi-VN/             # 越南文文件
 ├── zh-CN/             # 簡體中文文件
 ├── zh-TW/             # 繁體中文文件
 ├── COPYRIGHT          # 版權聲明（多語言索引）
@@ -35,7 +55,7 @@
 
 ```bash
 git clone git@gitee.com:lentiancn/godikit-docs.git
-cd godikit-docs/zh-TW    # 或 zh-CN / en-US
+cd godikit-docs/zh-TW    # 或其它 22 種語言目錄
 ```
 
 文件以 Markdown 撰寫，可直接使用任意 Markdown 閱讀器或靜態網站產生工具預覽。

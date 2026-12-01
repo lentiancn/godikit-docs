@@ -2,7 +2,7 @@
 
 > Official documentation repository for GodiKit
 
-English | [简体中文](../zh-CN/README.md) | [繁體中文](../zh-TW/README.md)
+[العربية](../ar-SA/README.md) | [বাংলা](../bn-BD/README.md) | [Deutsch](../de-DE/README.md) | English | [Español](../es-ES/README.md) | [Français](../fr-FR/README.md) | [हिन्दी](../hi-IN/README.md) | [Bahasa Indonesia](../id-ID/README.md) | [Italiano](../it-IT/README.md) | [日本語](../ja-JP/README.md) | [한국어](../ko-KR/README.md) | [मराठी](../mr-IN/README.md) | [Bahasa Melayu](../ms-MY/README.md) | [Nederlands](../nl-NL/README.md) | [Polski](../pl-PL/README.md) | [Português (Brasil)](../pt-BR/README.md) | [Русский](../ru-RU/README.md) | [ไทย](../th-TH/README.md) | [Türkçe](../tr-TR/README.md) | [اردو](../ur-PK/README.md) | [Tiếng Việt](../vi-VN/README.md) | [简体中文](../zh-CN/README.md) | [繁體中文](../zh-TW/README.md)
 
 ## Introduction
 
@@ -23,7 +23,27 @@ API reference, sample code, and accompanying assets.
 ```
 .
 ├── assets/            # Images, logos, and other static resources
+├── ar-SA/             # Arabic documentation
+├── bn-BD/             # Bengali documentation
+├── de-DE/             # German documentation
 ├── en-US/             # English documentation
+├── es-ES/             # Spanish documentation
+├── fr-FR/             # French documentation
+├── hi-IN/             # Hindi documentation
+├── id-ID/             # Indonesian documentation
+├── it-IT/             # Italian documentation
+├── ja-JP/             # Japanese documentation
+├── ko-KR/             # Korean documentation
+├── mr-IN/             # Marathi documentation
+├── ms-MY/             # Malay documentation
+├── nl-NL/             # Dutch documentation
+├── pl-PL/             # Polish documentation
+├── pt-BR/             # Brazilian Portuguese documentation
+├── ru-RU/             # Russian documentation
+├── th-TH/             # Thai documentation
+├── tr-TR/             # Turkish documentation
+├── ur-PK/             # Urdu documentation
+├── vi-VN/             # Vietnamese documentation
 ├── zh-CN/             # Simplified Chinese documentation
 ├── zh-TW/             # Traditional Chinese documentation
 ├── COPYRIGHT          # Copyright notice (multilingual index)
@@ -36,7 +56,7 @@ Clone the repository and enter the directory for your language:
 
 ```bash
 git clone git@gitee.com:lentiancn/godikit-docs.git
-cd godikit-docs/en-US    # or zh-CN / zh-TW
+cd godikit-docs/en-US    # or any of the other 22 language directories
 ```
 
 The documentation is written in Markdown and can be previewed with any Markdown reader
